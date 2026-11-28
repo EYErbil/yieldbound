@@ -1,0 +1,127 @@
+prior,method,lab,material_id,profile_id,err
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F1,F1_dP900,0.031226572401049608
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F1,F1_dP900,0.048254845941868026
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F1,F1_dP1070,0.049299955608858866
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F1,F1_dP1070,0.035395885147258874
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F1,F1_dP1280,0.1542469532560396
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F1,F1_dP1280,0.16408872959072424
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F1,F1_dP1490,0.03890583478096104
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F1,F1_dP1490,0.026665513806923082
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F1,F1_dP1950,0.05439920608575382
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F1,F1_dP1950,0.04401581024411719
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F1,F1_dP1990,0.03804083992057243
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F1,F1_dP1990,0.031522433832768586
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F2,F2_dP830,0.11280467423781615
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F2,F2_dP830,0.22240354944126167
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F2,F2_dP1450,0.13743315193305258
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F2,F2_dP1450,0.1334964503723181
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F2,F2_dP1590,0.2258908323136614
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F2,F2_dP1590,0.21451123365335303
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F2,F2_dP1650,0.08400942092081426
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F2,F2_dP1650,0.06699300326117777
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F2,F2_dP2680,0.16286303755985146
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F2,F2_dP2680,0.15210506469622975
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F2,F2_dP2720,0.15550875932668973
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F2,F2_dP2720,0.170226613732849
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F3,F3_dP4934,0.011564681353344404
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F3,F3_dP4934,0.02101396162607733
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F3,F3_dP5561,0.12707971974123078
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F3,F3_dP5561,0.13638465318511567
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F3,F3_dP6878,0.1975641905202845
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F3,F3_dP6878,0.1991451021707169
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F3,F3_dP7147,0.2505429039802885
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F3,F3_dP7147,0.29566559623112343
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 1,F3,F3_dP7360,0.1204436486077479
+"phi ~ U(0, 1)","MAP fit, slip model",lab 1,F3,F3_dP7360,0.10677579840044141
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 2,P1,P1_fig2_2,0.03684622064296433
+"phi ~ U(0, 1)","MAP fit, slip model",lab 2,P1,P1_fig2_2,0.02858273027402784
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3a,0.14827604362112512
+"phi ~ U(0, 1)","MAP fit, slip model",lab 2,P2,P2_fig2_3a,0.11648364271282047
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3b,0.061155721561221385
+"phi ~ U(0, 1)","MAP fit, slip model",lab 2,P2,P2_fig2_3b,0.0721762128566235
+"phi ~ U(0, 1)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3c,0.0691001241408938
+"phi ~ U(0, 1)","MAP fit, slip model",lab 2,P2,P2_fig2_3c,0.10076363427805075
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F1,F1_dP900,0.034693517533147866
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F1,F1_dP900,0.047445537637276866
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F1,F1_dP1070,0.03851983350595816
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F1,F1_dP1070,0.035578713336126375
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F1,F1_dP1280,0.166740063434897
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F1,F1_dP1280,0.16446562355833785
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F1,F1_dP1490,0.03093036162141206
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F1,F1_dP1490,0.027265448591316466
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F1,F1_dP1950,0.04046919288836997
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F1,F1_dP1950,0.04355626685193548
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F1,F1_dP1990,0.03517081580196992
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F1,F1_dP1990,0.03245641234132437
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F2,F2_dP830,0.17756962253119596
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F2,F2_dP830,0.2216685575484935
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F2,F2_dP1450,0.13814426205772484
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F2,F2_dP1450,0.13389730556652027
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F2,F2_dP1590,0.19359145415341825
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F2,F2_dP1590,0.2150322396279865
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F2,F2_dP1650,0.07415330157667173
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F2,F2_dP1650,0.06715547781689078
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F2,F2_dP2680,0.1564133665022033
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F2,F2_dP2680,0.15212157122774095
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F2,F2_dP2720,0.14444565400045187
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F2,F2_dP2720,0.17092740245970053
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F3,F3_dP4934,0.021338215764889246
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F3,F3_dP4934,0.022942985095988497
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F3,F3_dP5561,0.13669100466520967
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F3,F3_dP5561,0.13874728091790156
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F3,F3_dP6878,0.2121227377667502
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F3,F3_dP6878,0.1996756488429324
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F3,F3_dP7147,0.30809000650029295
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F3,F3_dP7147,0.2969748587196108
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 1,F3,F3_dP7360,0.11360712798676112
+"phi ~ U(0, 2)","MAP fit, slip model",lab 1,F3,F3_dP7360,0.10742971146823628
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 2,P1,P1_fig2_2,0.07816776787116794
+"phi ~ U(0, 2)","MAP fit, slip model",lab 2,P1,P1_fig2_2,0.0281849633069035
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3a,0.11873543409514703
+"phi ~ U(0, 2)","MAP fit, slip model",lab 2,P2,P2_fig2_3a,0.11682208507165183
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3b,0.04088046247281424
+"phi ~ U(0, 2)","MAP fit, slip model",lab 2,P2,P2_fig2_3b,0.07237875927499494
+"phi ~ U(0, 2)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3c,0.04667269934214755
+"phi ~ U(0, 2)","MAP fit, slip model",lab 2,P2,P2_fig2_3c,0.10050310584119138
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F1,F1_dP900,0.034543711718355005
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F1,F1_dP900,0.04772989662107015
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F1,F1_dP1070,0.02803610371761586
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F1,F1_dP1070,0.03555237460154656
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F1,F1_dP1280,0.1652232811189707
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F1,F1_dP1280,0.1646354034874564
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F1,F1_dP1490,0.03481189374227369
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F1,F1_dP1490,0.027408369258549652
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F1,F1_dP1950,0.06917842889939227
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F1,F1_dP1950,0.043489804225609045
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F1,F1_dP1990,0.03642591815165408
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F1,F1_dP1990,0.033011964577386574
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F2,F2_dP830,0.3120945404469107
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F2,F2_dP830,0.2218582491653856
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F2,F2_dP1450,0.13160061956850846
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F2,F2_dP1450,0.13455213555131118
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F2,F2_dP1590,0.18587863143157332
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F2,F2_dP1590,0.21618653295286214
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F2,F2_dP1650,0.07375639920919327
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F2,F2_dP1650,0.06776984140177121
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F2,F2_dP2680,0.13205404834027432
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F2,F2_dP2680,0.1543209150135072
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F2,F2_dP2720,0.12675673406736887
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F2,F2_dP2720,0.17336712170546442
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F3,F3_dP4934,0.02244298612583098
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F3,F3_dP4934,0.02355427610586419
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F3,F3_dP5561,0.14527094386902686
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F3,F3_dP5561,0.13899093713777255
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F3,F3_dP6878,0.2307435659556183
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F3,F3_dP6878,0.19999875773946799
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F3,F3_dP7147,0.3487717575222575
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F3,F3_dP7147,0.29764714263482484
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 1,F3,F3_dP7360,0.09934392560752851
+"phi ~ U(0, 4)","MAP fit, slip model",lab 1,F3,F3_dP7360,0.10765131099377459
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 2,P1,P1_fig2_2,0.0584593513726735
+"phi ~ U(0, 4)","MAP fit, slip model",lab 2,P1,P1_fig2_2,0.027188358881950883
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3a,0.10329955373094876
+"phi ~ U(0, 4)","MAP fit, slip model",lab 2,P2,P2_fig2_3a,0.11837737202245113
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3b,0.06796011264879624
+"phi ~ U(0, 4)","MAP fit, slip model",lab 2,P2,P2_fig2_3b,0.0754026199804099
+"phi ~ U(0, 4)",network trained with slip (λ = 1),lab 2,P2,P2_fig2_3c,0.055254703162937895
+"phi ~ U(0, 4)","MAP fit, slip model",lab 2,P2,P2_fig2_3c,0.10603037260463317

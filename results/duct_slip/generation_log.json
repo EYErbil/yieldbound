@@ -1,0 +1,72 @@
+{
+ "train": {
+  "n": 20000,
+  "mesh": 28,
+  "prior_draws": 28672,
+  "solves": 23272,
+  "solves_needed": 22579,
+  "accepted_of_solved": 20633,
+  "not_converged": 0,
+  "wall_s": 203.67583538799954,
+  "processes": 4,
+  "median_solve_ms": 31.1346600028628,
+  "mean_solve_ms": 34.77912536154249,
+  "median_solve_cpu_ms": 30.22724999999582,
+  "mean_solve_cpu_ms": 31.221585725335224,
+  "sum_solve_s": 809.3798054138169,
+  "sum_solve_cpu_s": 726.5887430000014,
+  "median_newton_iterations": 32.0,
+  "max_centreline_gain_per_slip": 1.5342479897818702,
+  "prescreen_bound": 4.0,
+  "solves_for_first_n": {
+   "2500": 2802,
+   "10000": 11299,
+   "20000": 22579
+  }
+ },
+ "val": {
+  "n": 1000,
+  "mesh": 28,
+  "prior_draws": 4096,
+  "solves": 1179,
+  "solves_needed": 1132,
+  "accepted_of_solved": 1044,
+  "not_converged": 0,
+  "wall_s": 10.065957815997535,
+  "processes": 4,
+  "median_solve_ms": 31.523960999038536,
+  "mean_solve_ms": 33.58899639104098,
+  "median_solve_cpu_ms": 30.356699999998682,
+  "mean_solve_cpu_ms": 31.383338252756804,
+  "sum_solve_s": 39.601426745037315,
+  "sum_solve_cpu_s": 37.00095580000027,
+  "median_newton_iterations": 32.0,
+  "max_centreline_gain_per_slip": 1.4372544532601343,
+  "prescreen_bound": 4.0
+ },
+ "test": {
+  "n": 300,
+  "mesh": 42,
+  "prior_draws": 4096,
+  "solves": 365,
+  "solves_needed": 333,
+  "accepted_of_solved": 329,
+  "not_converged": 0,
+  "wall_s": 9.498012768999615,
+  "processes": 4,
+  "median_solve_ms": 88.49958700011484,
+  "mean_solve_ms": 100.23800258900276,
+  "median_solve_cpu_ms": 83.69490000001178,
+  "mean_solve_cpu_ms": 85.58966931506899,
+  "sum_solve_s": 36.586870944986,
+  "sum_solve_cpu_s": 31.24022930000018,
+  "median_newton_iterations": 31.0,
+  "max_centreline_gain_per_slip": 1.4077426703137101,
+  "prescreen_bound": 4.0
+ },
+ "total": {
+  "solves": 24816,
+  "wall_s": 225.3199766359976,
+  "sum_solve_cpu_s": 794.8299281000018
+ }
+}

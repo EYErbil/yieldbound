@@ -1,0 +1,26 @@
+{
+ "train": {
+  "n": 10000,
+  "mesh": 28,
+  "solves": 27946,
+  "accepted": 27946,
+  "wall_s": 2120.3628931880003,
+  "median_solve_ms": 150.98691649996
+ },
+ "val": {
+  "n": 1000,
+  "mesh": 28,
+  "solves": 2787,
+  "accepted": 2787,
+  "wall_s": 337.7388634509998,
+  "median_solve_ms": 156.03742449980018
+ },
+ "test": {
+  "n": 500,
+  "mesh": 42,
+  "solves": 1389,
+  "accepted": 1389,
+  "wall_s": 258.46611723000024,
+  "median_solve_ms": 551.1558714999865
+ }
+}

@@ -1,0 +1,25 @@
+profile_id,variant,method,tau_w,err
+P2_fig2_3a,corrected U (main analysis),network trained without slip,35.042082884274166,0.12036306903181432
+P2_fig2_3a,corrected U (main analysis),network trained with slip,35.042082884274166,0.11873543409514703
+P2_fig2_3a,corrected U (main analysis),"MAP fit, slip model",35.042082884274166,0.11682208507165183
+P2_fig2_3a,corrected U (main analysis),"curve fit, slip model",35.042082884274166,0.08624591603339411
+P2_fig2_3a,"caption U, uncorrected",network trained without slip,23.259206353747913,0.29577875215981814
+P2_fig2_3a,"caption U, uncorrected",network trained with slip,23.259206353747913,0.2914267910812681
+P2_fig2_3a,"caption U, uncorrected","MAP fit, slip model",23.259206353747913,0.2963499755547008
+P2_fig2_3a,"caption U, uncorrected","curve fit, slip model",23.259206353747913,0.28673277969632377
+P2_fig2_3b,corrected U (main analysis),network trained without slip,70.70113904041668,0.06956095277692903
+P2_fig2_3b,corrected U (main analysis),network trained with slip,70.70113904041668,0.040880462472814176
+P2_fig2_3b,corrected U (main analysis),"MAP fit, slip model",70.70113904041668,0.07237875927499608
+P2_fig2_3b,corrected U (main analysis),"curve fit, slip model",70.70113904041668,0.06629232159652462
+P2_fig2_3b,"caption U, uncorrected",network trained without slip,39.84406731656656,0.19050691292494723
+P2_fig2_3b,"caption U, uncorrected",network trained with slip,39.84406731656656,0.22552871009332093
+P2_fig2_3b,"caption U, uncorrected","MAP fit, slip model",39.84406731656656,0.24619223110596752
+P2_fig2_3b,"caption U, uncorrected","curve fit, slip model",39.84406731656656,0.18479349738730783
+P2_fig2_3c,corrected U (main analysis),network trained without slip,92.61394468137753,0.0715873173680917
+P2_fig2_3c,corrected U (main analysis),network trained with slip,92.61394468137753,0.046672699342147836
+P2_fig2_3c,corrected U (main analysis),"MAP fit, slip model",92.61394468137753,0.10050310584118718
+P2_fig2_3c,corrected U (main analysis),"curve fit, slip model",92.61394468137753,0.10711851357240938
+P2_fig2_3c,"caption U, uncorrected",network trained without slip,49.93369530476493,0.24712936468088556
+P2_fig2_3c,"caption U, uncorrected",network trained with slip,49.93369530476493,0.2292799767842012
+P2_fig2_3c,"caption U, uncorrected","MAP fit, slip model",49.93369530476493,0.2727791506857072
+P2_fig2_3c,"caption U, uncorrected","curve fit, slip model",49.93369530476493,0.14000704564649905

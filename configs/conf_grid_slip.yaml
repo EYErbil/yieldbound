@@ -1,0 +1,56 @@
+# Grid of measurement points and noise for generator slip: sensors x noise. Same seed, priors and conditions as conf_slip.
+# lambda* = 1 fixed (selected in conf_noslip and conf_slip); defined 2026-10-27 before any grid result.
+# Immutable once results are logged: copy to a new file to change anything.
+name: conf_grid_slip
+model: slip
+seed: 20261026            # master seed; every RNG stream is derived from it
+training_seeds: [0, 1, 2] # 3 global seeds for network initialisation / batching
+
+geometry:
+  R: 0.0075               # m; 15 mm ID pipe = Hadj Arab et al. (2024) source metadata
+fluid:
+  rho: 1000.0             # kg/m^3, used only for the laminar-regime flag
+  Re_MR_max: 2100.0       # laminar limit on the Metzner-Reed Reynolds number
+  u_center_range: [0.001, 1.0]  # m/s; measurability filter (LDV-scale velocities), instrument-based not data-based
+
+prior:                    # prior of the simulated flows (Section 2 of the paper)
+  tau_y: {dist: uniform, low: 0.4, high: 2.0}       # Pa
+  K:     {dist: loguniform, low: 0.2, high: 2.05}   # Pa s^n
+  n:     {dist: uniform, low: 0.36, high: 0.70}     # -
+  beta:  {dist: uniform, low: 0.05, high: 0.85}     # tau_w = tau_y / beta  (operating condition)
+  phi:   {dist: uniform, low: 0.0, high: 2.0}       # slip velocity / no-slip centreline velocity
+
+counts: {train: 2500, val: 500, test: 500}   # independent base conditions
+dense_points: 101                            # clean reference profile resolution
+
+sensors:
+  layout: uniform         # x_i = x_max * i/(m-1), i = 0..m-1 (centreline included)
+  x_max: 1.0             # wall included: LDV reports a value at r = R (needed to see slip)
+  m: [4, 6, 8, 12]
+noise:
+  levels: [0.0, 0.01, 0.05]          # sigma = level * clean centreline velocity (generation-only scale)
+  replicates: {train: 1, val: 1, test: 1}
+
+# Admissible box for inference coordinates theta = (beta, n, kappa), kappa = ln(K / tau_w).
+# Derived from the generator prior (training-accessible only) plus margin; shared by NLS and MLPs.
+theta_box:
+  beta:  [0.0, 0.95]
+  n:     [0.2, 1.2]
+  kappa: [-7.0, 3.0]
+  phi:   [0.0, 3.0]
+
+nls:
+  n_starts: 3
+  max_nfev: 2000
+mlp:
+  hidden: [64, 64]
+  activation: silu
+  lr: 0.001
+  batch_size: 64
+  max_epochs: 3000
+  patience: 200
+  weight_decay: 0.0
+  lambdas: [0.0, 0.1, 1.0]   # physics-loss weights; selected on validation L_param only
+
+grid:
+  lambdas: [0.0, 1.0]

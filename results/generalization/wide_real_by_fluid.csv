@@ -1,0 +1,73 @@
+network,inputs,lab,material_id,err
+"noslip network, original prior",raw,lab 1,F1,0.17372948639815144
+"noslip network, original prior",raw,lab 1,F2,0.21037632955016525
+"noslip network, original prior",raw,lab 1,F3,0.2867818199596436
+"noslip network, original prior",raw,lab 2,P1,0.0410500689890411
+"noslip network, original prior",raw,lab 2,P2,0.07158731736809223
+"noslip network, original prior",raw,lab 3,C1,0.0629770344911478
+"noslip network, original prior",raw,lab 3,C2,0.3903826520634209
+"noslip network, original prior",raw,lab 3,C3,0.40651951650748597
+"noslip network, original prior",wall velocity subtracted,lab 1,F1,0.043449099540256095
+"noslip network, original prior",wall velocity subtracted,lab 1,F2,0.14573594088877728
+"noslip network, original prior",wall velocity subtracted,lab 1,F3,0.13833209681682593
+"noslip network, original prior",wall velocity subtracted,lab 2,P1,0.035519590400072056
+"noslip network, original prior",wall velocity subtracted,lab 2,P2,0.055973804141518806
+"noslip network, original prior",wall velocity subtracted,lab 3,C1,0.08847279865328397
+"noslip network, original prior",wall velocity subtracted,lab 3,C2,0.41708332058935205
+"noslip network, original prior",wall velocity subtracted,lab 3,C3,0.39300525938908015
+"noslip network, wide prior, N = 20000",raw,lab 1,F1,0.30237185118384696
+"noslip network, wide prior, N = 20000",raw,lab 1,F2,0.40582875413546404
+"noslip network, wide prior, N = 20000",raw,lab 1,F3,0.29242580009298336
+"noslip network, wide prior, N = 20000",raw,lab 2,P1,0.02640081602249184
+"noslip network, wide prior, N = 20000",raw,lab 2,P2,0.06327928092308348
+"noslip network, wide prior, N = 20000",raw,lab 3,C1,0.15537863956000103
+"noslip network, wide prior, N = 20000",raw,lab 3,C2,0.2828789517529243
+"noslip network, wide prior, N = 20000",raw,lab 3,C3,0.3098700072375161
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 1,F1,0.06467571809391655
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 1,F2,0.11735413387613647
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 1,F3,0.15390034606954503
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 2,P1,0.02758450637955008
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 2,P2,0.08129419558655884
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 3,C1,0.15511208839079024
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 3,C2,0.2980655004429178
+"noslip network, wide prior, N = 20000",wall velocity subtracted,lab 3,C3,0.32193490911225303
+"noslip network, wide prior, N = 2500",raw,lab 1,F1,0.8775760026928083
+"noslip network, wide prior, N = 2500",raw,lab 1,F2,1.014971733342284
+"noslip network, wide prior, N = 2500",raw,lab 1,F3,0.8071478711165255
+"noslip network, wide prior, N = 2500",raw,lab 2,P1,0.06724486357135562
+"noslip network, wide prior, N = 2500",raw,lab 2,P2,0.07959832941614467
+"noslip network, wide prior, N = 2500",raw,lab 3,C1,0.17591798261953484
+"noslip network, wide prior, N = 2500",raw,lab 3,C2,0.3463224000601023
+"noslip network, wide prior, N = 2500",raw,lab 3,C3,0.3299067665639621
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 1,F1,0.06659954346418671
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 1,F2,0.1365526945901056
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 1,F3,0.14025593190507624
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 2,P1,0.04461312685800669
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 2,P2,0.04487849116788209
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 3,C1,0.20791969030380128
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 3,C2,0.326906352428245
+"noslip network, wide prior, N = 2500",wall velocity subtracted,lab 3,C3,0.320611106637985
+"slip network, original prior",raw,lab 1,F1,0.03684532465396404
+"slip network, original prior",raw,lab 1,F2,0.1504295102513276
+"slip network, original prior",raw,lab 1,F3,0.13669100466520967
+"slip network, original prior",raw,lab 2,P1,0.07816776787116794
+"slip network, original prior",raw,lab 2,P2,0.04667269934214755
+"slip network, original prior",raw,lab 3,C1,0.10446733042384826
+"slip network, original prior",raw,lab 3,C2,0.423510174659526
+"slip network, original prior",raw,lab 3,C3,0.4150071483205856
+"slip network, wide prior, N = 20000",raw,lab 1,F1,0.06053993901902337
+"slip network, wide prior, N = 20000",raw,lab 1,F2,0.1252656816034669
+"slip network, wide prior, N = 20000",raw,lab 1,F3,0.16659528660487324
+"slip network, wide prior, N = 20000",raw,lab 2,P1,0.014599475762467232
+"slip network, wide prior, N = 20000",raw,lab 2,P2,0.07372395169615739
+"slip network, wide prior, N = 20000",raw,lab 3,C1,0.11707715294108045
+"slip network, wide prior, N = 20000",raw,lab 3,C2,0.2937593907038516
+"slip network, wide prior, N = 20000",raw,lab 3,C3,0.2977970028431467
+"slip network, wide prior, N = 2500",raw,lab 1,F1,0.05470777170491487
+"slip network, wide prior, N = 2500",raw,lab 1,F2,0.1279315780897096
+"slip network, wide prior, N = 2500",raw,lab 1,F3,0.1379898248572133
+"slip network, wide prior, N = 2500",raw,lab 2,P1,0.0569628911387041
+"slip network, wide prior, N = 2500",raw,lab 2,P2,0.08543533215436537
+"slip network, wide prior, N = 2500",raw,lab 3,C1,0.1377325424930043
+"slip network, wide prior, N = 2500",raw,lab 3,C2,0.24818032673821408
+"slip network, wide prior, N = 2500",raw,lab 3,C3,0.2586457948253639

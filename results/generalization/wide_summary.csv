@@ -1,0 +1,73 @@
+generator,test_set,method,where,median,rms,share_gt_10pct,n
+conf_noslip,original test set,"LS, 3 starts",inside,0.02732236908610521,0.06034884213786558,0.092,500
+conf_noslip,original test set,"MAP, original prior",inside,0.017071941513458092,0.04480472451026631,0.046,500
+conf_noslip,original test set,"MAP, wide prior",inside,0.021170724120900097,0.045290864252108536,0.046,500
+conf_noslip,original test set,"Network, original prior",inside,0.02100063193001317,0.03467162816874533,0.014,500
+conf_noslip,original test set,"Network, wide prior, N = 20000",inside,0.026233698978564597,0.046074934385200696,0.04,500
+conf_noslip,original test set,"Network, wide prior, N = 2500",inside,0.03111663996254509,0.04740318869894721,0.03,500
+conf_noslip,wide test set,"LS, 3 starts",inside,0.027157605473667544,0.061347760771720425,0.10576923076923077,416
+conf_noslip,wide test set,"LS, 3 starts",scale outside,0.019572774145368635,0.04785308836296671,0.05785123966942149,363
+conf_noslip,wide test set,"LS, 3 starts",shape outside,0.026305762259503884,0.09186835254454667,0.1457821457821458,1221
+conf_noslip,wide test set,"MAP, original prior",inside,0.020059510819987893,0.04105659666732031,0.028846153846153848,416
+conf_noslip,wide test set,"MAP, original prior",scale outside,0.015555015596806285,0.044870285794984296,0.049586776859504134,363
+conf_noslip,wide test set,"MAP, original prior",shape outside,0.04746626700935083,0.14059484552811338,0.2702702702702703,1221
+conf_noslip,wide test set,"MAP, wide prior",inside,0.022174353936003623,0.04939631144142837,0.06009615384615385,416
+conf_noslip,wide test set,"MAP, wide prior",scale outside,0.012481626437864131,0.0379628883785436,0.030303030303030304,363
+conf_noslip,wide test set,"MAP, wide prior",shape outside,0.025076663318733556,0.08169149684616987,0.10810810810810811,1221
+conf_noslip,wide test set,"Network, original prior",inside,0.023219661031598275,0.040186191476820725,0.016826923076923076,416
+conf_noslip,wide test set,"Network, original prior",scale outside,0.0250241274777166,0.05094593379416059,0.06060606060606061,363
+conf_noslip,wide test set,"Network, original prior",shape outside,0.0523358948096635,0.10413515987532397,0.2809172809172809,1221
+conf_noslip,wide test set,"Network, wide prior, N = 20000",inside,0.02825021608439053,0.05008613077268532,0.05048076923076923,416
+conf_noslip,wide test set,"Network, wide prior, N = 20000",scale outside,0.022024208902537177,0.04090868088858867,0.030303030303030304,363
+conf_noslip,wide test set,"Network, wide prior, N = 20000",shape outside,0.025416628393819005,0.06116047186599994,0.09746109746109746,1221
+conf_noslip,wide test set,"Network, wide prior, N = 2500",inside,0.033128485337823255,0.050229222069082785,0.04567307692307692,416
+conf_noslip,wide test set,"Network, wide prior, N = 2500",scale outside,0.025736927407476833,0.04524438878345962,0.03856749311294766,363
+conf_noslip,wide test set,"Network, wide prior, N = 2500",shape outside,0.03548372324291428,0.06988844791047462,0.13513513513513514,1221
+conf_slip,original test set,"LS, 3 starts",inside,0.050766881577139836,0.09182129251560477,0.212,500
+conf_slip,original test set,"MAP, original prior",inside,0.023796527021672405,0.048081672648202,0.064,500
+conf_slip,original test set,"MAP, wide prior",inside,0.028427599289076542,0.054097833887083474,0.068,500
+conf_slip,original test set,"Network, original prior",inside,0.025878405148246415,0.04484681413937214,0.04,500
+conf_slip,original test set,"Network, wide prior, N = 20000",inside,0.03770817471340969,0.05681251801660772,0.07,500
+conf_slip,original test set,"Network, wide prior, N = 2500",inside,0.039532264092577915,0.057883569933603524,0.066,500
+conf_slip,wide test set,"LS, 3 starts",inside,0.044126006223818556,0.09036652969185525,0.22535211267605634,284
+conf_slip,wide test set,"LS, 3 starts",scale outside,0.028496379480786205,0.08609672754243676,0.1762114537444934,227
+conf_slip,wide test set,"LS, 3 starts",shape outside,0.04768113206311824,0.14206220584035914,0.27535258562793824,1489
+conf_slip,wide test set,"MAP, original prior",inside,0.025094974802928563,0.04821478560667309,0.045774647887323945,284
+conf_slip,wide test set,"MAP, original prior",scale outside,0.022553020929543244,0.05935631719439185,0.0881057268722467,227
+conf_slip,wide test set,"MAP, original prior",shape outside,0.049023110989499546,0.12295868705251259,0.2612491605104097,1489
+conf_slip,wide test set,"MAP, wide prior",inside,0.026896275350256908,0.059329805632918696,0.09859154929577464,284
+conf_slip,wide test set,"MAP, wide prior",scale outside,0.019447474764439657,0.05862629512585287,0.09251101321585903,227
+conf_slip,wide test set,"MAP, wide prior",shape outside,0.03941196997898948,0.10369326911635722,0.180658159838818,1489
+conf_slip,wide test set,"Network, original prior",inside,0.027530604450813345,0.04729709078633061,0.03873239436619718,284
+conf_slip,wide test set,"Network, original prior",scale outside,0.03198289066160534,0.06943314124828742,0.14537444933920704,227
+conf_slip,wide test set,"Network, original prior",shape outside,0.05982352155193856,0.12868007555270186,0.2719946272666219,1489
+conf_slip,wide test set,"Network, wide prior, N = 20000",inside,0.03775387885135952,0.057165093449569944,0.07746478873239436,284
+conf_slip,wide test set,"Network, wide prior, N = 20000",scale outside,0.028242885320770746,0.05762194659835825,0.0881057268722467,227
+conf_slip,wide test set,"Network, wide prior, N = 20000",shape outside,0.0427425570592433,0.09415171035039818,0.20416386836803224,1489
+conf_slip,wide test set,"Network, wide prior, N = 2500",inside,0.040650653105920614,0.05734078114099699,0.07394366197183098,284
+conf_slip,wide test set,"Network, wide prior, N = 2500",scale outside,0.032258700258377,0.061340560254222264,0.10572687224669604,227
+conf_slip,wide test set,"Network, wide prior, N = 2500",shape outside,0.048975532585451675,0.09981565126562537,0.2216252518468771,1489
+conf_noslip,original test set,"LS, 3 starts",all,0.02732236908610521,0.06034884213786558,0.092,500
+conf_noslip,original test set,"MAP, original prior",all,0.017071941513458092,0.04480472451026631,0.046,500
+conf_noslip,original test set,"MAP, wide prior",all,0.021170724120900097,0.045290864252108536,0.046,500
+conf_noslip,original test set,"Network, original prior",all,0.02100063193001317,0.03467162816874533,0.014,500
+conf_noslip,original test set,"Network, wide prior, N = 20000",all,0.026233698978564597,0.046074934385200696,0.04,500
+conf_noslip,original test set,"Network, wide prior, N = 2500",all,0.03111663996254509,0.04740318869894721,0.03,500
+conf_noslip,wide test set,"LS, 3 starts",all,0.024827386009020427,0.07969273756091065,0.1215,2000
+conf_noslip,wide test set,"MAP, original prior",all,0.03320295895089165,0.11306517839719164,0.18,2000
+conf_noslip,wide test set,"MAP, wide prior",all,0.022146975724865306,0.06959357416330386,0.084,2000
+conf_noslip,wide test set,"Network, original prior",all,0.03958274998032213,0.08618195190519176,0.186,2000
+conf_noslip,wide test set,"Network, wide prior, N = 20000",all,0.02541615651549631,0.0557599793805486,0.0755,2000
+conf_noslip,wide test set,"Network, wide prior, N = 2500",all,0.03277072662126264,0.062275536279064174,0.099,2000
+conf_slip,original test set,"LS, 3 starts",all,0.050766881577139836,0.09182129251560477,0.212,500
+conf_slip,original test set,"MAP, original prior",all,0.023796527021672405,0.048081672648202,0.064,500
+conf_slip,original test set,"MAP, wide prior",all,0.028427599289076542,0.054097833887083474,0.068,500
+conf_slip,original test set,"Network, original prior",all,0.025878405148246415,0.04484681413937214,0.04,500
+conf_slip,original test set,"Network, wide prior, N = 20000",all,0.03770817471340969,0.05681251801660772,0.07,500
+conf_slip,original test set,"Network, wide prior, N = 2500",all,0.039532264092577915,0.057883569933603524,0.066,500
+conf_slip,wide test set,"LS, 3 starts",all,0.0445824146470659,0.13048439183348426,0.257,2000
+conf_slip,wide test set,"MAP, original prior",all,0.04253819571706689,0.10948040008563142,0.211,2000
+conf_slip,wide test set,"MAP, wide prior",all,0.03448262321319493,0.09431347156145332,0.159,2000
+conf_slip,wide test set,"Network, original prior",all,0.05007285849917685,0.11485941180179929,0.2245,2000
+conf_slip,wide test set,"Network, wide prior, N = 20000",all,0.03975326434442114,0.08625856827156879,0.173,2000
+conf_slip,wide test set,"Network, wide prior, N = 2500",all,0.04552250284989488,0.09116758871671089,0.1875,2000

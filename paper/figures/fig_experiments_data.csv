@@ -1,0 +1,216 @@
+series,fluid,profile,err
+No-slip network,F1,F1_dP900,0.2107669659029539
+No-slip network,F1,F1_dP1070,0.1965490002108521
+No-slip network,F1,F1_dP1280,0.2249742387809014
+No-slip network,F1,F1_dP1490,0.145603471770887
+No-slip network,F1,F1_dP1950,0.1509099725854508
+No-slip network,F1,F1_dP1990,0.0882850559514046
+No-slip network,F1,median,0.17372948639815144
+No-slip network,F2,F2_dP830,0.2626844640337779
+No-slip network,F2,F2_dP1450,0.2617388889590863
+No-slip network,F2,F2_dP1590,0.1628032037735188
+No-slip network,F2,F2_dP1650,0.2083482603310615
+No-slip network,F2,F2_dP2680,0.1357211326905242
+No-slip network,F2,F2_dP2720,0.2124043987692689
+No-slip network,F2,median,0.2103763295501652
+No-slip network,F3,F3_dP4934,0.2678842193691351
+No-slip network,F3,F3_dP5561,0.2993740824075482
+No-slip network,F3,F3_dP6878,0.2867818199596436
+No-slip network,F3,F3_dP7147,0.3011312124628966
+No-slip network,F3,F3_dP7360,0.2322992876889413
+No-slip network,F3,median,0.2867818199596436
+No-slip network,P1,P1_fig2_2,0.0410500689890411
+No-slip network,P1,median,0.0410500689890411
+No-slip network,P2,P2_fig2_3a,0.1203630690318143
+No-slip network,P2,P2_fig2_3b,0.0695609527769288
+No-slip network,P2,P2_fig2_3c,0.0715873173680922
+No-slip network,P2,median,0.0715873173680922
+No-slip network,C1,C1_dP244,0.2179797108678164
+No-slip network,C1,C1_dP500,0.0610980106342135
+No-slip network,C1,C1_dP642,0.0487165493665526
+No-slip network,C1,C1_dP764,0.0629770344911478
+No-slip network,C1,C1_dP1020,0.0730094651448147
+No-slip network,C1,median,0.0629770344911478
+No-slip network,C2,C2_dP1069,0.4640687281521589
+No-slip network,C2,C2_dP1760,0.4055246617663187
+No-slip network,C2,C2_dP2247,0.3572419001477097
+No-slip network,C2,C2_dP2464,0.3876109573262185
+No-slip network,C2,C2_dP3081,0.3903826520634209
+No-slip network,C2,median,0.3903826520634209
+No-slip network,C3,C3_dP2592,0.3925304109345932
+No-slip network,C3,C3_dP3992,0.3852503566112382
+No-slip network,C3,C3_dP4751,0.4205086220803787
+No-slip network,C3,C3_dP5044,0.4774370472808771
+No-slip network,C3,median,0.40651951650748597
+"No-slip network, wall velocity subtracted",F1,F1_dP900,0.0182763060239627
+"No-slip network, wall velocity subtracted",F1,F1_dP1070,0.0481850139233097
+"No-slip network, wall velocity subtracted",F1,F1_dP1280,0.1551686802034444
+"No-slip network, wall velocity subtracted",F1,F1_dP1490,0.0387131851572024
+"No-slip network, wall velocity subtracted",F1,F1_dP1950,0.0886992913952125
+"No-slip network, wall velocity subtracted",F1,F1_dP1990,0.0307918883333553
+"No-slip network, wall velocity subtracted",F1,median,0.04344909954025605
+"No-slip network, wall velocity subtracted",F2,F2_dP830,0.2602100820749877
+"No-slip network, wall velocity subtracted",F2,F2_dP1450,0.1347728801385183
+"No-slip network, wall velocity subtracted",F2,F2_dP1590,0.1923572798698496
+"No-slip network, wall velocity subtracted",F2,F2_dP1650,0.0700512691418566
+"No-slip network, wall velocity subtracted",F2,F2_dP2680,0.1478431842060633
+"No-slip network, wall velocity subtracted",F2,F2_dP2720,0.1436286975714912
+"No-slip network, wall velocity subtracted",F2,median,0.14573594088877723
+"No-slip network, wall velocity subtracted",F3,F3_dP4934,0.0247255951489767
+"No-slip network, wall velocity subtracted",F3,F3_dP5561,0.1383320968168259
+"No-slip network, wall velocity subtracted",F3,F3_dP6878,0.1722271112314606
+"No-slip network, wall velocity subtracted",F3,F3_dP7147,0.1953567596451137
+"No-slip network, wall velocity subtracted",F3,F3_dP7360,0.123261570377085
+"No-slip network, wall velocity subtracted",F3,median,0.1383320968168259
+Slip network,F1,F1_dP900,0.0346935175331478
+Slip network,F1,F1_dP1070,0.0385198335059581
+Slip network,F1,F1_dP1280,0.166740063434897
+Slip network,F1,F1_dP1490,0.030930361621412
+Slip network,F1,F1_dP1950,0.0404691928883699
+Slip network,F1,F1_dP1990,0.0351708158019699
+Slip network,F1,median,0.036845324653964
+Slip network,F2,F2_dP830,0.1775696225311959
+Slip network,F2,F2_dP1450,0.1381442620577248
+Slip network,F2,F2_dP1590,0.1935914541534182
+Slip network,F2,F2_dP1650,0.0741533015766717
+Slip network,F2,F2_dP2680,0.1564133665022033
+Slip network,F2,F2_dP2720,0.1444456540004518
+Slip network,F2,median,0.15042951025132756
+Slip network,F3,F3_dP4934,0.0213382157648892
+Slip network,F3,F3_dP5561,0.1366910046652096
+Slip network,F3,F3_dP6878,0.2121227377667502
+Slip network,F3,F3_dP7147,0.3080900065002929
+Slip network,F3,F3_dP7360,0.1136071279867611
+Slip network,F3,median,0.1366910046652096
+Slip network,P1,P1_fig2_2,0.0781677678711679
+Slip network,P1,median,0.0781677678711679
+Slip network,P2,P2_fig2_3a,0.118735434095147
+Slip network,P2,P2_fig2_3b,0.0408804624728142
+Slip network,P2,P2_fig2_3c,0.0466726993421475
+Slip network,P2,median,0.0466726993421475
+Slip network,C1,C1_dP244,0.2318673736801377
+Slip network,C1,C1_dP500,0.06129650916651
+Slip network,C1,C1_dP642,0.1044673304238482
+Slip network,C1,C1_dP764,0.0922662207612481
+Slip network,C1,C1_dP1020,0.1074936066855369
+Slip network,C1,median,0.1044673304238482
+Slip network,C2,C2_dP1069,0.471123223706141
+Slip network,C2,C2_dP1760,0.423510174659526
+Slip network,C2,C2_dP2247,0.3988433752805662
+Slip network,C2,C2_dP2464,0.4160857113804032
+Slip network,C2,C2_dP3081,0.4605393199904224
+Slip network,C2,median,0.423510174659526
+Slip network,C3,C3_dP2592,0.3902906516315469
+Slip network,C3,C3_dP3992,0.3970704413279338
+Slip network,C3,C3_dP4751,0.4329438553132373
+Slip network,C3,C3_dP5044,0.4986741386385667
+Slip network,C3,median,0.41500714832058555
+"MAP fit, slip model",F1,F1_dP900,0.0474455286740481
+"MAP fit, slip model",F1,F1_dP1070,0.0355787139316177
+"MAP fit, slip model",F1,F1_dP1280,0.1644656227746754
+"MAP fit, slip model",F1,F1_dP1490,0.0272654547885248
+"MAP fit, slip model",F1,F1_dP1950,0.0435562668519356
+"MAP fit, slip model",F1,F1_dP1990,0.0324564071091452
+"MAP fit, slip model",F1,median,0.03956749039177665
+"MAP fit, slip model",F2,F2_dP830,0.2216685575484933
+"MAP fit, slip model",F2,F2_dP1450,0.1338972997747543
+"MAP fit, slip model",F2,F2_dP1590,0.2150322383922618
+"MAP fit, slip model",F2,F2_dP1650,0.0671554778168907
+"MAP fit, slip model",F2,F2_dP2680,0.1521215707140983
+"MAP fit, slip model",F2,F2_dP2720,0.1709274142069007
+"MAP fit, slip model",F2,median,0.1615244924604995
+"MAP fit, slip model",F3,F3_dP4934,0.0229429853250712
+"MAP fit, slip model",F3,F3_dP5561,0.1387472827333315
+"MAP fit, slip model",F3,F3_dP6878,0.199675641993887
+"MAP fit, slip model",F3,F3_dP7147,0.2969748932058018
+"MAP fit, slip model",F3,F3_dP7360,0.1074297116340882
+"MAP fit, slip model",F3,median,0.1387472827333315
+"MAP fit, slip model",P1,P1_fig2_2,0.0281849633069033
+"MAP fit, slip model",P1,median,0.0281849633069033
+"MAP fit, slip model",P2,P2_fig2_3a,0.1168220850716518
+"MAP fit, slip model",P2,P2_fig2_3b,0.0723787301948555
+"MAP fit, slip model",P2,P2_fig2_3c,0.1005031058411914
+"MAP fit, slip model",P2,median,0.1005031058411914
+"MAP fit, slip model",C1,C1_dP244,0.253683288346429
+"MAP fit, slip model",C1,C1_dP500,0.1258895530781023
+"MAP fit, slip model",C1,C1_dP642,0.2172845922067081
+"MAP fit, slip model",C1,C1_dP764,0.2416277352482783
+"MAP fit, slip model",C1,C1_dP1020,0.3802258647172951
+"MAP fit, slip model",C1,median,0.2416277352482783
+"MAP fit, slip model",C2,C2_dP1069,0.4759052172823198
+"MAP fit, slip model",C2,C2_dP1760,0.4150010465903355
+"MAP fit, slip model",C2,C2_dP2247,0.3984806410543683
+"MAP fit, slip model",C2,C2_dP2464,0.4282268755171949
+"MAP fit, slip model",C2,C2_dP3081,0.5306387956388728
+"MAP fit, slip model",C2,median,0.4282268755171949
+"MAP fit, slip model",C3,C3_dP2592,0.4137829978890815
+"MAP fit, slip model",C3,C3_dP3992,0.3850060088204585
+"MAP fit, slip model",C3,C3_dP4751,0.4144968481035134
+"MAP fit, slip model",C3,C3_dP5044,0.486621983386017
+"MAP fit, slip model",C3,median,0.4141399229962974
+"LS fit, slip model",F1,F1_dP900,0.0424430922795772
+"LS fit, slip model",F1,F1_dP1070,0.0390126611208988
+"LS fit, slip model",F1,F1_dP1280,0.135487765347744
+"LS fit, slip model",F1,F1_dP1490,0.1355251075781757
+"LS fit, slip model",F1,F1_dP1950,0.0615550798273614
+"LS fit, slip model",F1,F1_dP1990,0.1279175999149532
+"LS fit, slip model",F1,median,0.09473633987115729
+"LS fit, slip model",F2,F2_dP830,0.1727789668426279
+"LS fit, slip model",F2,F2_dP1450,0.1333417924116957
+"LS fit, slip model",F2,F2_dP1590,0.2433081434012427
+"LS fit, slip model",F2,F2_dP1650,0.056745805226464
+"LS fit, slip model",F2,F2_dP2680,0.1039080790452703
+"LS fit, slip model",F2,F2_dP2720,0.1887634033430755
+"LS fit, slip model",F2,median,0.1530603796271618
+"LS fit, slip model",F3,F3_dP4934,0.0354785705444538
+"LS fit, slip model",F3,F3_dP5561,0.1536231575083302
+"LS fit, slip model",F3,F3_dP6878,0.1433602873543334
+"LS fit, slip model",F3,F3_dP7147,0.2543033229312836
+"LS fit, slip model",F3,F3_dP7360,0.1766527152411466
+"LS fit, slip model",F3,median,0.1536231575083302
+"LS fit, slip model",P1,P1_fig2_2,0.0156283694432118
+"LS fit, slip model",P1,median,0.0156283694432118
+"LS fit, slip model",P2,P2_fig2_3a,0.0862459160333941
+"LS fit, slip model",P2,P2_fig2_3b,0.0662923321463229
+"LS fit, slip model",P2,P2_fig2_3c,0.107118496957669
+"LS fit, slip model",P2,median,0.0862459160333941
+"LS fit, slip model",C1,C1_dP244,0.1551882447296409
+"LS fit, slip model",C1,C1_dP500,0.2543426196485335
+"LS fit, slip model",C1,C1_dP642,0.2916465979105926
+"LS fit, slip model",C1,C1_dP764,0.3224440040469777
+"LS fit, slip model",C1,C1_dP1020,0.3342938652012298
+"LS fit, slip model",C1,median,0.2916465979105926
+"LS fit, slip model",C2,C2_dP1069,0.3484713777910416
+"LS fit, slip model",C2,C2_dP1760,0.2431658754866963
+"LS fit, slip model",C2,C2_dP2247,0.2122764613623534
+"LS fit, slip model",C2,C2_dP2464,0.2333488090638472
+"LS fit, slip model",C2,C2_dP3081,0.2547042932961619
+"LS fit, slip model",C2,median,0.2431658754866963
+"LS fit, slip model",C3,C3_dP2592,0.2884741013713973
+"LS fit, slip model",C3,C3_dP3992,0.2394179624514089
+"LS fit, slip model",C3,C3_dP4751,0.2474441611179369
+"LS fit, slip model",C3,C3_dP5044,0.2816795364387127
+"LS fit, slip model",C3,median,0.2645618487783248
+"Prior mean, no data",F1,median,0.2237414955823198
+"Prior mean, no data",F2,median,0.3869157276500834
+"Prior mean, no data",F3,median,0.089261616899824
+"Prior mean, no data",P1,median,1.77852017250147
+"Prior mean, no data",P2,median,1.9303368692858105
+"Prior mean, no data",C1,median,1.2642093555357308
+"Prior mean, no data",C2,median,0.9783347520707488
+"Prior mean, no data",C3,median,0.8594899521713855
+"distance to exact posterior mean, noslip_net",F1,median,0.1605110540144829
+"distance to exact posterior mean, noslip_net",F2,median,0.1624227461623426
+"distance to exact posterior mean, noslip_net",F3,median,0.1904014099488818
+"distance to exact posterior mean, noslip_net",C1,median,0.0774577596279959
+"distance to exact posterior mean, noslip_net",C2,median,0.0373450527690813
+"distance to exact posterior mean, noslip_net",C3,median,0.01418344842722935
+"distance to exact posterior mean, noslip_net_corrected",F1,median,0.0189075143891369
+"distance to exact posterior mean, noslip_net_corrected",F2,median,0.00960732655079405
+"distance to exact posterior mean, noslip_net_corrected",F3,median,0.0187761467821394
+"distance to exact posterior mean, slip_net",F1,median,0.0123863371021362
+"distance to exact posterior mean, slip_net",F2,median,0.012369334726772
+"distance to exact posterior mean, slip_net",F3,median,0.014168886413555
+"distance to exact posterior mean, slip_net",C1,median,0.0469008753950153
+"distance to exact posterior mean, slip_net",C2,median,0.0285468302464297
+"distance to exact posterior mean, slip_net",C3,median,0.02281571518889505

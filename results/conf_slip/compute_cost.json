@@ -1,0 +1,12 @@
+{
+  "nls_median_ms_per_profile": 66.91008200004944,
+  "nls_median_function_evals": 260.0,
+  "mlp_single_profile_ms": 0.0566560001118432,
+  "mlp_batched_ms_per_profile": 0.0011301329998332,
+  "synthetic_generation_s": 0.41352164200009156,
+  "mlp_train_s_lam0": 4.371382448999991,
+  "mlp_train_s_lamstar": 13.731421968333393,
+  "lambda_star": 1.0,
+  "hardware": "cloud sandbox CPU (2 vCPU), NumPy/SciPy single-thread-ish; same machine for all methods",
+  "break_even_queries_lam0": 71.57305731802808
+}

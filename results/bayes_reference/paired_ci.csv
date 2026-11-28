@@ -1,0 +1,31 @@
+generator,comparison,statistic,difference,ci_lo,ci_hi
+conf_noslip,"network minus posterior mean, exact prior",median,0.0027869447662536018,0.0013352534660716466,0.004778106790609232
+conf_noslip,"network minus posterior mean, exact prior",rms,0.0019556693441068404,0.000987102303062438,0.0029543972155294048
+conf_noslip,"network minus posterior mean, exact prior",share_gt_10pct,0.0,-0.006,0.006
+conf_noslip,network minus posterior-mean flow curve,median,0.003966663109689253,0.0025996631518683884,0.005696623660707177
+conf_noslip,network minus posterior-mean flow curve,rms,0.002579524084686667,0.0015553504907507099,0.003655779861962234
+conf_noslip,network minus posterior-mean flow curve,share_gt_10pct,0.002,0.0,0.006000000000000002
+conf_noslip,"network minus MAP, exact prior",median,0.0026732274363203516,0.0011540865320909407,0.005027841836675313
+conf_noslip,"network minus MAP, exact prior",rms,-0.0018650490567462402,-0.004169894950343118,0.0004877631631219358
+conf_noslip,"network minus MAP, exact prior",share_gt_10pct,-0.007999999999999998,-0.020000000000000004,0.004
+conf_noslip,"network minus MAP-NLS, 3 starts",median,0.0039286900149356,0.0022543108151088917,0.005604096300313111
+conf_noslip,"network minus MAP-NLS, 3 starts",rms,-0.010133096307249956,-0.01573929482227853,-0.0046517139723860545
+conf_noslip,"network minus MAP-NLS, 3 starts",share_gt_10pct,-0.032,-0.05,-0.014000000000000002
+conf_noslip,"network minus LS, 3 starts",median,-0.006233211702381898,-0.007969972173446837,-0.0029088400216634065
+conf_noslip,"network minus LS, 3 starts",rms,-0.025539742413125004,-0.030879757730444296,-0.02025010950177861
+conf_noslip,"network minus LS, 3 starts",share_gt_10pct,-0.078,-0.104,-0.054000000000000006
+conf_slip,"network minus posterior mean, exact prior",median,0.0023369871702128495,0.000555461200797914,0.004242011445320753
+conf_slip,"network minus posterior mean, exact prior",rms,0.0015835179517725145,0.0001651543778501797,0.0029960001790437056
+conf_slip,"network minus posterior mean, exact prior",share_gt_10pct,-0.0020000000000000018,-0.016,0.010000000000000002
+conf_slip,network minus posterior-mean flow curve,median,0.0032395916471529493,0.0014821068593777354,0.005323164978123813
+conf_slip,network minus posterior-mean flow curve,rms,0.0021312749492104904,0.0007251320537358068,0.0035668919792101977
+conf_slip,network minus posterior-mean flow curve,share_gt_10pct,-0.008,-0.020000000000000004,0.0040000000000000036
+conf_slip,"network minus MAP, exact prior",median,-0.0009557979160014982,-0.0033608192718330675,0.0016132959178568487
+conf_slip,"network minus MAP, exact prior",rms,-0.0029353033955581143,-0.005718242913368366,-0.00018105853950197234
+conf_slip,"network minus MAP, exact prior",share_gt_10pct,-0.005999999999999998,-0.022000000000000002,0.010000000000000002
+conf_slip,"network minus MAP-NLS, 3 starts",median,0.0020818701464225507,6.0844509437754184e-05,0.004321642862174129
+conf_slip,"network minus MAP-NLS, 3 starts",rms,-0.003234859367238767,-0.006968587016994819,0.00030517385668563855
+conf_slip,"network minus MAP-NLS, 3 starts",share_gt_10pct,-0.024,-0.042,-0.006000000000000005
+conf_slip,"network minus LS, 3 starts",median,-0.023738585474610753,-0.02961913137047041,-0.016561592727775933
+conf_slip,"network minus LS, 3 starts",rms,-0.04580982886116441,-0.052949876693183025,-0.038755919758018745
+conf_slip,"network minus LS, 3 starts",share_gt_10pct,-0.172,-0.20800000000000002,-0.13599999999999998

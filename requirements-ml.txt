@@ -1,0 +1,6 @@
+# Only for the checks with standard libraries (src/scaleup.py, src/posterior_check.py).
+# Everything else in the repository runs with requirements.txt. Versions are the ones used for the paper.
+-r requirements.txt
+torch==2.15.0
+sbi==0.27.0
+emcee==3.1.6

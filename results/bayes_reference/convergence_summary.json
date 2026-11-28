@@ -1,0 +1,21 @@
+{
+ "conf_noslip": {
+  "n_profiles": 30,
+  "ess_min": 35667.92822028577,
+  "repeat_max_dmean_over_sd": 0.01339218187848755,
+  "repeat_median_dmean_over_sd": 0.00443052450540712,
+  "stored_max_dmean_over_sd": 0.016199253914100053,
+  "repeat_max_sd_ratio_dev": 0.01039475217312913,
+  "n_quadrature": 10,
+  "quad_max_dmean_over_sd": 0.01457849237772342,
+  "quad_max_sd_ratio_dev": 0.005919842262299024
+ },
+ "conf_slip": {
+  "n_profiles": 30,
+  "ess_min": 33199.70152015695,
+  "repeat_max_dmean_over_sd": 0.025578922947552173,
+  "repeat_median_dmean_over_sd": 0.005950866170006744,
+  "stored_max_dmean_over_sd": 0.028233850676118045,
+  "repeat_max_sd_ratio_dev": 0.010465981096177801
+ }
+}

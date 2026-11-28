@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 Ege Yigit Erbil
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+Data notice: the digitized experimental data in data/experimental/ are NOT covered by the
+MIT licence above.
+* hadjarab2024_*: derived from Hadj Arab et al. (2024), Applied Rheology 34(1),
+  doi:10.1515/arh-2024-0015, distributed under CC BY 4.0 with attribution.
+* peixinho2004_*: data points read from figures of J. Peixinho's PhD thesis (Universite Henri
+  Poincare - Nancy 1, 2004; HAL tel-01748373, "HAL Authorization" licence). Cite the thesis
+  when using them; the thesis itself is not redistributed here.
+* garciablanco2023_*: marker positions read from Fig. 7 of Garcia-Blanco et al. (2023), Rheologica Acta 62:93-110,
+  doi:10.1007/s00397-022-01379-4 (copyright the authors, exclusive licence to Springer). Only digitized numbers are
+  stored, with attribution; the figure itself is not reproduced. Cite the article when using them.
+See the "Experimental data" section of README.md.

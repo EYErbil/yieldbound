@@ -1,0 +1,295 @@
+panel,law,x,y,kind
+b,lowest yield stress,1.0029036220893721,0.0,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.020050125313283207,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.040100250626566414,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.06015037593984962,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.08020050125313283,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.10025062656641603,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.12030075187969924,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.14035087719298245,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.16040100250626566,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.18045112781954886,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.20050125313283207,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.22055137844611528,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.24060150375939848,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.2606516290726817,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.2807017543859649,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.3007518796992481,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.3208020050125313,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.3408521303258145,u/u(0) against r/R
+b,lowest yield stress,1.0029036220893721,0.3609022556390977,u/u(0) against r/R
+b,lowest yield stress,1.0029026721134569,0.38095238095238093,u/u(0) against r/R
+b,lowest yield stress,1.002883711486337,0.40100250626566414,u/u(0) against r/R
+b,lowest yield stress,1.002798485625907,0.42105263157894735,u/u(0) against r/R
+b,lowest yield stress,1.0025710410093853,0.44110275689223055,u/u(0) against r/R
+b,lowest yield stress,1.0021005309595037,0.46115288220551376,u/u(0) against r/R
+b,lowest yield stress,1.0012628815231974,0.48120300751879697,u/u(0) against r/R
+b,lowest yield stress,0.9999119693180084,0.5012531328320802,u/u(0) against r/R
+b,lowest yield stress,0.9978805246312071,0.5213032581453634,u/u(0) against r/R
+b,lowest yield stress,0.9949808587765306,0.5413533834586466,u/u(0) against r/R
+b,lowest yield stress,0.9910054698257572,0.5614035087719298,u/u(0) against r/R
+b,lowest yield stress,0.9857275594727662,0.581453634085213,u/u(0) against r/R
+b,lowest yield stress,0.978901482318924,0.6015037593984962,u/u(0) against r/R
+b,lowest yield stress,0.9702631421650239,0.6215538847117794,u/u(0) against r/R
+b,lowest yield stress,0.9595303457197194,0.6416040100250626,u/u(0) against r/R
+b,lowest yield stress,0.946403121401651,0.6616541353383458,u/u(0) against r/R
+b,lowest yield stress,0.9305640090511039,0.681704260651629,u/u(0) against r/R
+b,lowest yield stress,0.9116783250568332,0.7017543859649122,u/u(0) against r/R
+b,lowest yield stress,0.889394406455697,0.7218045112781954,u/u(0) against r/R
+b,lowest yield stress,0.8633438368604963,0.7418546365914787,u/u(0) against r/R
+b,lowest yield stress,0.8331416565406106,0.7619047619047619,u/u(0) against r/R
+b,lowest yield stress,0.7983865585716177,0.7819548872180451,u/u(0) against r/R
+b,lowest yield stress,0.7586610726509694,0.8020050125313283,u/u(0) against r/R
+b,lowest yield stress,0.7135317379239661,0.8220551378446115,u/u(0) against r/R
+b,lowest yield stress,0.6625492659614964,0.8421052631578947,u/u(0) against r/R
+b,lowest yield stress,0.6052486948665582,0.8621553884711779,u/u(0) against r/R
+b,lowest yield stress,0.541149535351873,0.8822055137844611,u/u(0) against r/R
+b,lowest yield stress,0.46975590951955937,0.9022556390977443,u/u(0) against r/R
+b,lowest yield stress,0.39055668298103285,0.9223057644110275,u/u(0) against r/R
+b,lowest yield stress,0.30302559087735564,0.9423558897243107,u/u(0) against r/R
+b,lowest yield stress,0.206621358294357,0.9624060150375939,u/u(0) against r/R
+b,lowest yield stress,0.1007878155107392,0.9824561403508771,u/u(0) against r/R
+b,lowest yield stress,0.29036220893721154,0.0,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,0.29036220893721154,0.14285714285714285,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,0.29036220893721154,0.2857142857142857,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,0.2734753803810053,0.42857142857142855,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,-0.7302771999054936,0.5714285714285714,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,-1.000000000390311,0.7142857142857143,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,0.761448256429087,0.8571428571428571,"difference from the reference at the eight points, % of u(0)"
+b,lowest yield stress,0.0,1.0,"difference from the reference at the eight points, % of u(0)"
+b,reference,1.0,0.0,u/u(0) against r/R
+b,reference,1.0,0.020050125313283207,u/u(0) against r/R
+b,reference,1.0,0.040100250626566414,u/u(0) against r/R
+b,reference,1.0,0.06015037593984962,u/u(0) against r/R
+b,reference,1.0,0.08020050125313283,u/u(0) against r/R
+b,reference,1.0,0.10025062656641603,u/u(0) against r/R
+b,reference,1.0,0.12030075187969924,u/u(0) against r/R
+b,reference,1.0,0.14035087719298245,u/u(0) against r/R
+b,reference,1.0,0.16040100250626566,u/u(0) against r/R
+b,reference,1.0,0.18045112781954886,u/u(0) against r/R
+b,reference,1.0,0.20050125313283207,u/u(0) against r/R
+b,reference,1.0,0.22055137844611528,u/u(0) against r/R
+b,reference,1.0,0.24060150375939848,u/u(0) against r/R
+b,reference,1.0,0.2606516290726817,u/u(0) against r/R
+b,reference,1.0,0.2807017543859649,u/u(0) against r/R
+b,reference,1.0,0.3007518796992481,u/u(0) against r/R
+b,reference,1.0,0.3208020050125313,u/u(0) against r/R
+b,reference,1.0,0.3408521303258145,u/u(0) against r/R
+b,reference,1.0,0.3609022556390977,u/u(0) against r/R
+b,reference,1.0,0.38095238095238093,u/u(0) against r/R
+b,reference,1.0,0.40100250626566414,u/u(0) against r/R
+b,reference,1.0,0.42105263157894735,u/u(0) against r/R
+b,reference,1.0,0.44110275689223055,u/u(0) against r/R
+b,reference,1.0,0.46115288220551376,u/u(0) against r/R
+b,reference,1.0,0.48120300751879697,u/u(0) against r/R
+b,reference,0.99999995322805,0.5012531328320802,u/u(0) against r/R
+b,reference,0.9998627177924371,0.5213032581453634,u/u(0) against r/R
+b,reference,0.9991099101435323,0.5413533834586466,u/u(0) against r/R
+b,reference,0.9972881520364277,0.5614035087719298,u/u(0) against r/R
+b,reference,0.9939868098772219,0.581453634085213,u/u(0) against r/R
+b,reference,0.9888199626027694,0.6015037593984962,u/u(0) against r/R
+b,reference,0.9814189841333972,0.6215538847117794,u/u(0) against r/R
+b,reference,0.9714284490052433,0.6416040100250626,u/u(0) against r/R
+b,reference,0.9585035425120397,0.6616541353383458,u/u(0) against r/R
+b,reference,0.9423082806587207,0.681704260651629,u/u(0) against r/R
+b,reference,0.9225142152976564,0.7017543859649122,u/u(0) against r/R
+b,reference,0.8987994523260193,0.7218045112781954,u/u(0) against r/R
+b,reference,0.8708478832574912,0.7418546365914787,u/u(0) against r/R
+b,reference,0.8383485685058927,0.7619047619047619,u/u(0) against r/R
+b,reference,0.8009952322360243,0.7819548872180451,u/u(0) against r/R
+b,reference,0.7584858415506809,0.8020050125313283,u/u(0) against r/R
+b,reference,0.7105222509089808,0.8220551378446115,u/u(0) against r/R
+b,reference,0.656809897988639,0.8421052631578947,u/u(0) against r/R
+b,reference,0.5970575408006731,0.8621553884711779,u/u(0) against r/R
+b,reference,0.5309770283658135,0.8822055137844611,u/u(0) against r/R
+b,reference,0.45828309904373704,0.9022556390977443,u/u(0) against r/R
+b,reference,0.37869320190296546,0.9223057644110275,u/u(0) against r/R
+b,reference,0.29192733748069283,0.9423558897243107,u/u(0) against r/R
+b,reference,0.19770791500650603,0.9624060150375939,u/u(0) against r/R
+b,reference,0.09575962371838134,0.9824561403508771,u/u(0) against r/R
+b,reference,0.0,0.0,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,0.14285714285714285,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,0.2857142857142857,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,0.42857142857142855,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,0.5714285714285714,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,0.7142857142857143,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,0.8571428571428571,"difference from the reference at the eight points, % of u(0)"
+b,reference,0.0,1.0,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,0.9980025382722758,0.0,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.020050125313283207,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.040100250626566414,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.06015037593984962,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.08020050125313283,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.10025062656641603,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.12030075187969924,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.14035087719298245,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.16040100250626566,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.18045112781954886,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.20050125313283207,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.22055137844611528,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.24060150375939848,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.2606516290726817,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.2807017543859649,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.3007518796992481,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.3208020050125313,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.3408521303258145,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.3609022556390977,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.38095238095238093,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.40100250626566414,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.42105263157894735,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.44110275689223055,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.46115288220551376,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.48120300751879697,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.5012531328320802,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.5213032581453634,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.5413533834586466,u/u(0) against r/R
+b,highest yield stress,0.9980025382722758,0.5614035087719298,u/u(0) against r/R
+b,highest yield stress,0.9976739901579457,0.581453634085213,u/u(0) against r/R
+b,highest yield stress,0.9953812446658579,0.6015037593984962,u/u(0) against r/R
+b,highest yield stress,0.9902667308184266,0.6215538847117794,u/u(0) against r/R
+b,highest yield stress,0.9818385528000904,0.6416040100250626,u/u(0) against r/R
+b,highest yield stress,0.9697196199749123,0.6616541353383458,u/u(0) against r/R
+b,highest yield stress,0.9535968928815859,0.681704260651629,u/u(0) against r/R
+b,highest yield stress,0.933199383589539,0.7017543859649122,u/u(0) against r/R
+b,highest yield stress,0.9082862701165361,0.7218045112781954,u/u(0) against r/R
+b,highest yield stress,0.8786396369971937,0.7418546365914787,u/u(0) against r/R
+b,highest yield stress,0.8440596710817374,0.7619047619047619,u/u(0) against r/R
+b,highest yield stress,0.8043612953987408,0.7819548872180451,u/u(0) against r/R
+b,highest yield stress,0.7593717072483056,0.8020050125313283,u/u(0) against r/R
+b,highest yield stress,0.7089285162949136,0.8220551378446115,u/u(0) against r/R
+b,highest yield stress,0.6528782980103099,0.8421052631578947,u/u(0) against r/R
+b,highest yield stress,0.591075444663647,0.8621553884711779,u/u(0) against r/R
+b,highest yield stress,0.5233812355907512,0.8822055137844611,u/u(0) against r/R
+b,highest yield stress,0.44966307295849434,0.9022556390977443,u/u(0) against r/R
+b,highest yield stress,0.36979384499760615,0.9223057644110275,u/u(0) against r/R
+b,highest yield stress,0.2836513891542742,0.9423558897243107,u/u(0) against r/R
+b,highest yield stress,0.1911180347748627,0.9624060150375939,u/u(0) against r/R
+b,highest yield stress,0.09208020995743138,0.9824561403508771,u/u(0) against r/R
+b,highest yield stress,-0.19974617277241924,0.0,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,-0.19974617277241924,0.14285714285714285,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,-0.19974617277241924,0.2857142857142857,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,-0.19974617277241924,0.42857142857142855,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,0.21381241077924606,0.5714285714285714,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,0.9999999989640518,0.7142857142857143,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,-0.5504525758571521,0.8571428571428571,"difference from the reference at the eight points, % of u(0)"
+b,highest yield stress,0.0,1.0,"difference from the reference at the eight points, % of u(0)"
+c,lowest yield stress,0.01,0.4835880008819322,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.011226677735108135,0.4886360682994179,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.012603829296797275,0.493898525447389,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.01414991297434576,0.4993844773858094,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.015885651294280528,0.5051034158634864,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.017834308769319095,0.5110652357406162,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.020022003718155844,0.5172802521087901,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.02247805833548725,0.5237592181380799,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.02523539170434766,0.5305133436820846,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.02833096101839324,0.5375543146731266,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.031806256927941194,0.5448943133411559,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.03570785964900463,0.5525460392913428,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.04008806328898464,0.5605227314768315,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.04500557675700497,0.5688381911046663,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.0505263106533568,0.5775068055145267,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.05672426068491978,0.5865435730715847,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.06368249944718586,0.5959641291165512,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.07149428986597577,0.6057847730178143,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.08026433522257174,0.6160224963724723,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.09011018251665019,0.6266950124050543,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.1011637979766207,0.6378207866147956,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.11357333583431051,0.6494190687244918,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.12750512407130135,0.6615099259862116,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.14314589375234793,0.674114277901489,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.16070528182616392,0.6872539324160739,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.18041864093920726,0.7009516236518595,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.20255019392306675,0.7152310512412723,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.22739657523579285,0.730116921332181,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.2552908068239518,0.74563498933427,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.2866067616948252,0.761812104480836,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.3217641750250737,0.7786762562831113,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.3612342699709432,0.7962566229574843,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.40554607358408296,0.8145836219094095,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.45529350748669495,0.833688962361351,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.5111433483440168,0.8536057002158186,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.5738441648302396,0.8743682952484169,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.6442363508721374,0.8960126707298652,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.7232633896483537,0.918576275580145,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.8119844993184013,0.9420981491623113,tau/tau_w against shear rate / wall shear rate
+c,lowest yield stress,0.9115888299750822,0.9666189888280772,tau/tau_w against shear rate / wall shear rate
+c,reference,0.01,0.5397164117362141,tau/tau_w against shear rate / wall shear rate
+c,reference,0.011226677735108135,0.542326094310063,tau/tau_w against shear rate / wall shear rate
+c,reference,0.012603829296797275,0.5451072536825079,tau/tau_w against shear rate / wall shear rate
+c,reference,0.01414991297434576,0.5480711572363148,tau/tau_w against shear rate / wall shear rate
+c,reference,0.015885651294280528,0.5512298127104691,tau/tau_w against shear rate / wall shear rate
+c,reference,0.017834308769319095,0.5545960168474393,tau/tau_w against shear rate / wall shear rate
+c,reference,0.020022003718155844,0.5581834072369494,tau/tau_w against shear rate / wall shear rate
+c,reference,0.02247805833548725,0.5620065175662989,tau/tau_w against shear rate / wall shear rate
+c,reference,0.02523539170434766,0.5660808365010651,tau/tau_w against shear rate / wall shear rate
+c,reference,0.02833096101839324,0.5704228704347335,tau/tau_w against shear rate / wall shear rate
+c,reference,0.031806256927941194,0.5750502103614763,tau/tau_w against shear rate / wall shear rate
+c,reference,0.03570785964900463,0.5799816031430013,tau/tau_w against shear rate / wall shear rate
+c,reference,0.04008806328898464,0.5852370274581961,tau/tau_w against shear rate / wall shear rate
+c,reference,0.04500557675700497,0.5908377747432663,tau/tau_w against shear rate / wall shear rate
+c,reference,0.0505263106533568,0.5968065354502805,tau/tau_w against shear rate / wall shear rate
+c,reference,0.05672426068491978,0.6031674909735844,tau/tau_w against shear rate / wall shear rate
+c,reference,0.06368249944718586,0.609946411616508,tau/tau_w against shear rate / wall shear rate
+c,reference,0.07149428986597577,0.6171707609952609,tau/tau_w against shear rate / wall shear rate
+c,reference,0.08026433522257174,0.6248698073029899,tau/tau_w against shear rate / wall shear rate
+c,reference,0.09011018251665019,0.6330747418847651,tau/tau_w against shear rate / wall shear rate
+c,reference,0.1011637979766207,0.6418188056038812,tau/tau_w against shear rate / wall shear rate
+c,reference,0.11357333583431051,0.6511374235114261,tau/tau_w against shear rate / wall shear rate
+c,reference,0.12750512407130135,0.6610683483647041,tau/tau_w against shear rate / wall shear rate
+c,reference,0.14314589375234793,0.6716518135759563,tau/tau_w against shear rate / wall shear rate
+c,reference,0.16070528182616392,0.6829306962110225,tau/tau_w against shear rate / wall shear rate
+c,reference,0.18041864093920726,0.6949506906983054,tau/tau_w against shear rate / wall shear rate
+c,reference,0.20255019392306675,0.7077604939517871,tau/tau_w against shear rate / wall shear rate
+c,reference,0.22739657523579285,0.7214120026580945,tau/tau_w against shear rate / wall shear rate
+c,reference,0.2552908068239518,0.7359605235268856,tau/tau_w against shear rate / wall shear rate
+c,reference,0.2866067616948252,0.7514649973563502,tau/tau_w against shear rate / wall shear rate
+c,reference,0.3217641750250737,0.767988237821587,tau/tau_w against shear rate / wall shear rate
+c,reference,0.3612342699709432,0.7855971859532677,tau/tau_w against shear rate / wall shear rate
+c,reference,0.40554607358408296,0.8043631813375619,tau/tau_w against shear rate / wall shear rate
+c,reference,0.45529350748669495,0.8243622511360451,tau/tau_w against shear rate / wall shear rate
+c,reference,0.5111433483440168,0.8456754180965007,tau/tau_w against shear rate / wall shear rate
+c,reference,0.5738441648302396,0.8683890288024703,tau/tau_w against shear rate / wall shear rate
+c,reference,0.6442363508721374,0.8925951034913959,tau/tau_w against shear rate / wall shear rate
+c,reference,0.7232633896483537,0.9183917088585845,tau/tau_w against shear rate / wall shear rate
+c,reference,0.8119844993184013,0.945883355357342,tau/tau_w against shear rate / wall shear rate
+c,reference,0.9115888299750822,0.9751814206048709,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.01,0.5817477088200479,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.011226677735108135,0.5830399771509285,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.012603829296797275,0.584448972305028,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.01414991297434576,0.585985237875293,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.015885651294280528,0.5876602698266201,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.017834308769319095,0.589486602520832,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.020022003718155844,0.5914779025120375,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.02247805833548725,0.5936490708142544,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.02523539170434766,0.5960163544065664,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.02833096101839324,0.5985974678102152,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.031806256927941194,0.6014117256473966,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.03570785964900463,0.604480187173706,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.04008806328898464,0.6078258138657756,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.04500557675700497,0.6114736412433447,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.0505263106533568,0.6154509662115142,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.05672426068491978,0.6197875513250801,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.06368249944718586,0.6245158475034678,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.07149428986597577,0.6296712368628551,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.08026433522257174,0.6352922974826125,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.09011018251665019,0.6414210920873215,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.1011637979766207,0.6481034828045971,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.11357333583431051,0.6553894743540644,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.12750512407130135,0.6633335882355934,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.14314589375234793,0.6719952707168634,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.16070528182616392,0.6814393376732522,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.18041864093920726,0.691736459608814,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.20255019392306675,0.7029636904877841,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.22739657523579285,0.7152050443338884,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.2552908068239518,0.7285521239121864,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.2866067616948252,0.743104806197905,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.3217641750250737,0.7589719897616727,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.3612342699709432,0.7762724096638769,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.40554607358408296,0.7951355259560483,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.45529350748669495,0.8157024924379804,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.5111433483440168,0.8381272129198487,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.5738441648302396,0.8625774928934016,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.6442363508721374,0.8892362952302466,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.7232633896483537,0.9183031093036931,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.8119844993184013,0.9499954437793718,tau/tau_w against shear rate / wall shear rate
+c,highest yield stress,0.9115888299750822,0.9845504542452714,tau/tau_w against shear rate / wall shear rate

@@ -1,0 +1,139 @@
+{
+  "config": "configs/conf_noslip.yaml",
+  "config_hash": "574316fa3266",
+  "model": "noslip",
+  "generator_source_hash": "3d30cba32e5c",
+  "units": {
+    "r": "m",
+    "u": "m/s",
+    "tau": "Pa",
+    "K": "Pa s^n",
+    "G": "Pa/m"
+  },
+  "counts": {
+    "train": 2500,
+    "test": 500,
+    "val": 500
+  },
+  "rejections": {
+    "n_drawn": 8416,
+    "n_rejected_Re": 413,
+    "n_rejected_u_center": 4503
+  },
+  "observation_sets": [
+    {
+      "key": "m8_noise0.01_train_rep0",
+      "m": 8,
+      "noise": 0.01,
+      "split": "train",
+      "replicate": 0,
+      "n": 2500
+    },
+    {
+      "key": "m8_noise0.01_val_rep0",
+      "m": 8,
+      "noise": 0.01,
+      "split": "val",
+      "replicate": 0,
+      "n": 500
+    },
+    {
+      "key": "m8_noise0.01_test_rep0",
+      "m": 8,
+      "noise": 0.01,
+      "split": "test",
+      "replicate": 0,
+      "n": 500
+    },
+    {
+      "key": "m12_noise0.01_train_rep0",
+      "m": 12,
+      "noise": 0.01,
+      "split": "train",
+      "replicate": 0,
+      "n": 2500
+    },
+    {
+      "key": "m12_noise0.01_val_rep0",
+      "m": 12,
+      "noise": 0.01,
+      "split": "val",
+      "replicate": 0,
+      "n": 500
+    },
+    {
+      "key": "m12_noise0.01_test_rep0",
+      "m": 12,
+      "noise": 0.01,
+      "split": "test",
+      "replicate": 0,
+      "n": 500
+    }
+  ],
+  "generation_wall_time_s": 0.37903183100002025,
+  "note": "SYNTHETIC analytical data (exact laminar no-slip HB). Not experimental observations.",
+  "accepted_ranges": {
+    "tau_y": [
+      0.4004762655522511,
+      1.9994311654695172
+    ],
+    "K": [
+      0.20000819684092697,
+      2.049715720335753
+    ],
+    "n": [
+      0.3604181666273883,
+      0.6997739669095648
+    ],
+    "phi": [
+      0.0,
+      0.0
+    ],
+    "tau_w": [
+      0.6482916224527072,
+      30.012777140627165
+    ],
+    "beta": [
+      0.05033022575772277,
+      0.8307976306914828
+    ],
+    "kappa": [
+      -3.9158350984974,
+      0.07503066145566314
+    ],
+    "u_center": [
+      0.0010006655211950229,
+      0.9943387758477198
+    ],
+    "Re_MR": [
+      0.0013316865753176521,
+      865.2066721475207
+    ]
+  },
+  "post_filter_param_corr": {
+    "tau_y": {
+      "tau_y": 1.0,
+      "K": 0.0419,
+      "n": 0.0193,
+      "beta": 0.263
+    },
+    "K": {
+      "tau_y": 0.0419,
+      "K": 1.0,
+      "n": -0.005,
+      "beta": -0.3554
+    },
+    "n": {
+      "tau_y": 0.0193,
+      "K": -0.005,
+      "n": 1.0,
+      "beta": -0.0655
+    },
+    "beta": {
+      "tau_y": 0.263,
+      "K": -0.3554,
+      "n": -0.0655,
+      "beta": 1.0
+    }
+  }
+}

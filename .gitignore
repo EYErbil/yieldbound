@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Simulated data are regenerated from fixed seeds (python -m src.sample_synthetic --config configs/<name>.yaml).
+# Only the two main benchmarks are stored, because most analyses read them.
+data/synthetic/*/
+!data/synthetic/conf_noslip/
+!data/synthetic/conf_slip/
+# Large regenerable intermediate predictions (python -m src.train_synthetic)
+results/**/mlp_predictions_all.csv
+# Live logs of long runs
+results/*_log.txt
+# Training logs that the sbi package writes where it is run
+sbi-logs/
+# Flows of an unfinished configuration (python -m src.scaleup npe continues from them)
+results/scaleup/*_part.npz
+
+# LaTeX build output
+paper/**/*.pdf
+!paper/figures/*.pdf
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.out
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.fls
+paper/**/*.fdb_latexmk
+paper/**/*.synctex.gz
+paper/**/*.spl
+
+# Archives and OS clutter
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
